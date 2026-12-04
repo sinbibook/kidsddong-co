@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "version": "1.0.0",
-    "generatedAt": "2026-12-04T08:31:46.003739124Z",
+    "version": "1.1.0",
+    "generatedAt": "2026-12-04T10:26:46.088785879Z",
     "templateType": "trip_i",
     "propertyId": "0cffcdf0-6137-4ed4-aefd-ba7eafe0ce25",
     "homepageId": "01a1b8cd-bdea-7687-b1c0-b9910b070fb3"
@@ -2579,18 +2579,8 @@
       },
       "theme": {
         "font": {
-          "koMain": {
-            "cdn": "https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/static/pretendard.min.css",
-            "key": "pretendard",
-            "woff2": null,
-            "family": "Pretendard"
-          },
-          "koSub": {
-            "cdn": "https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/static/pretendard.min.css",
-            "key": "pretendard",
-            "woff2": null,
-            "family": "Pretendard"
-          },
+          "koMain": null,
+          "koSub": null,
           "enMain": {
             "cdn": "https://fonts.googleapis.com/css2?family=Sour+Gummy:ital,wght@0,100..900;1,100..900&display=swap",
             "key": "sourgummy",
